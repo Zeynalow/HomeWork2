@@ -57,5 +57,8 @@
 # truck.info()
 # print("Fare:", truck.get_fare(5))\
 
-#-Home-Work-
+import requests
+import json
 
+response = requests.get("https://jsonplaceholder.typicode.com/posts/5")
+print(json.dumps(response.json(),indent=2))
